@@ -93,17 +93,53 @@ mac-dev-setup/
   * **Material Icon Theme** (`pkief.material-icon-theme`): Ícones bonitos para cada tipo de arquivo e pasta na árvore do projeto.
   * **Catppuccin Mocha** (`catppuccin.catppuccin-vsc`): Tema escuro elegante em sintonia com o terminal Ghostty.
 
+### 7. Ferramentas Modernas de Qualidade, Segurança e ORMs
+* **[Gitleaks](https://github.com/gitleaks/gitleaks)**: Previne o vazamento acidental de chaves de API e senhas antes do commit.
+* **[Biome JS](https://biomejs.dev/)**: Formatação e linting ultra-rápidos em Rust.
+* **[Dotenvx](https://dotenvx.com/)**: Encriptação e gerenciamento seguro de arquivos `.env`.
+* **ORMs recomendados:** **Drizzle ORM** (para novos projetos ultrafast em TypeScript) + **Prisma ORM** (para projetos já existentes).
+
 ---
 
-## ⚡ Como Executar o Setup Automatizado
+## 🚀 Automação Git & Como Subir este Repositório para o GitHub
 
-Para configurar a máquina, abra o terminal e execute:
+O arquivo `zshrc_custom.zsh` inclui comandos poderosos para agilizar seu fluxo Git:
+
+### 1. Criar um repositório no GitHub em 1 único comando (`repo-create`):
+```bash
+# Na pasta do seu projeto, execute:
+repo-create meu-novo-projeto public   # ou private
+```
+
+### 2. Commit Rápido + Push (`gqc`):
+```bash
+gqc "feat: adicionado nova funcionalidade"
+```
+
+### 3. Subir este projeto (`mac-dev-setup`) para o seu GitHub:
+
+Para salvar este script de setup no seu próprio GitHub e rodar em qualquer Mac futuro:
+
+1. **Faça login no GitHub CLI (apenas uma vez):**
+   ```bash
+   gh auth login
+   ```
+2. **Crie e envie este repositório para o GitHub:**
+   ```bash
+   cd /Users/diogosilva/.gemini/antigravity-ide/scratch/mac-dev-setup
+   gh repo create mac-dev-setup --public --source=. --remote=origin --push
+   ```
+
+---
+
+## ⚡ Como Executar o Setup Automatizado em Qualquer Mac
 
 ```bash
-# 1. Navegue até o diretório do projeto
-cd /Users/diogosilva/.gemini/antigravity-ide/scratch/mac-dev-setup
+# 1. Clocar seu repositório no novo Mac
+gh repo clone mac-dev-setup
+cd mac-dev-setup
 
-# 2. Execute o script de instalação
+# 2. Executar o script de instalação
 ./setup.sh
 ```
 
