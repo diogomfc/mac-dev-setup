@@ -103,3 +103,9 @@ repo-create() {
 
 # Ollama / IA Local
 alias ai-run="ollama run"
+
+# --- Gerenciamento de Bancos de Dados Locais ---
+alias db-up="docker compose -f ~/Developer/databases/docker-compose.yml up -d"
+alias db-down="docker compose -f ~/Developer/databases/docker-compose.yml down"
+alias db-logs="docker logs -f local_postgres"
+alias db-psql="docker exec -it local_postgres psql -U postgres -d devdb"
