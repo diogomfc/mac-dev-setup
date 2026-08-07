@@ -1,6 +1,6 @@
 # Configuração do Starship Prompt
 format = """
-[┌──$username$hostname](bold blue) $directory$git_branch$git_status$node$python$bun$docker_context
+[┌──$username$hostname](bold blue) $directory$git_branch$git_status$nodejs$python$bun$docker_context
 [└─>](bold green) """
 
 add_newline = true
@@ -17,7 +17,7 @@ style = "purple bold"
 [git_status]
 style = "red bold"
 
-[node]
+[nodejs]
 symbol = "⬢ "
 style = "green bold"
 
