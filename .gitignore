@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.trsh
+
+# Local / Temp
+*.log
+.vscode/
+.idea/
